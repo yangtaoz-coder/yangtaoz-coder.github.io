@@ -1,0 +1,22 @@
+# 基础数值计算
+numpy==2.0.0
+scipy==1.14.0
+
+# 数据处理
+pandas==2.2.2
+
+# 数据可视化
+matplotlib==3.9.0
+seaborn==0.13.2
+plotly==5.22.0
+
+# 机器学习
+scikit-learn==1.5.0
+
+# Jupyter Notebook
+jupyter==1.0.0
+ipykernel==6.29.4
+
+# 其他工具
+requests==2.32.3
+tqdm==4.66.4
